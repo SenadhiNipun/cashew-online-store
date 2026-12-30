@@ -1,0 +1,19 @@
+id,name,category,sizes,available,featured,image,description,taste,allergens
+SALT,Sea salt,plain,100g=850 | 250g=1990 | 500g=3890,yes,yes,images/demo/salt.webp | images/demo/salt-bowl.webp | images/demo/roasted-close.webp,"Roasted until golden, then finished with sea salt. The one everybody finishes first.",Salty,
+DEVIL,Devilled,spiced,100g=890 | 250g=2090 | 500g=4050,yes,yes,images/demo/devilled.webp,"Red chilli, salt and a little heat that stays with you.",Hot,
+DARK,Dark chocolate,sweet,100g=1150 | 250g=2750 | 500g=5350,yes,yes,images/demo/dark.webp | images/demo/dark-bowl.webp,A whole roasted cashew under a thick coat of dark chocolate.,Bittersweet,May contain milk
+TURM,Golden turmeric,spiced,100g=890 | 250g=2090 | 500g=4050,yes,yes,images/demo/turmeric.webp,"Roasted in the skin with turmeric. Warm, earthy and bright yellow.",Mild,
+MATCHA,Sweet matcha,sweet,100g=980 | 250g=2350 | 500g=4550,yes,yes,images/demo/matcha.webp,Dusted with green tea and a little sugar.,Lightly sweet,
+ROAST,Plain roasted,plain,100g=850 | 250g=1990 | 500g=3890,yes,no,images/demo/roasted.webp | images/demo/roasted-close.webp,"Only cashews, slowly roasted. No salt and nothing else added.",Unsalted,
+HONEY,Honey,sweet,100g=920 | 250g=2190 | 500g=4250,yes,yes,images/demo/honey.webp,"A thin, crisp shell of honey around a soft nut.",Sweet,
+WHITE,White chocolate & coconut,sweet,100g=1190 | 250g=2850 | 500g=5550,yes,yes,images/demo/white.webp | images/demo/white-close.webp,White chocolate and coconut over a crunchy cashew.,Sweet,Contains milk
+SKIN,Roasted in the skin,plain,100g=820 | 250g=1890 | 500g=3690,yes,no,images/demo/skin.webp,"The thin red skin stays on for a deeper, toasted flavour.",Lightly salted,
+CINN,Cinnamon sugar,sweet,100g=920 | 250g=2190 | 500g=4250,yes,no,images/demo/cinnamon.webp | images/demo/cinnamon-2.webp,Rolled in cinnamon and sugar while still warm.,Sweet and spiced,
+COCO,Toasted coconut,sweet,100g=950 | 250g=2250 | 500g=4390,yes,no,images/demo/coconut.webp,Flakes of toasted coconut on a glazed cashew.,Sweet,
+COCOA,Cocoa dusted,sweet,100g=950 | 250g=2250 | 500g=4390,yes,no,images/demo/cocoa.webp,"Dry cocoa powder outside, buttery cashew inside.",Bittersweet,
+LIME,Lime,spiced,100g=890 | 250g=2090 | 500g=4050,yes,no,images/demo/lime.webp,Sharp lime and salt on a skin-on roasted nut.,Tangy,
+VAN,Vanilla crunch,sweet,100g=950 | 250g=2250 | 500g=4390,yes,no,images/demo/vanilla.webp | images/demo/vanilla-2.webp,Cooked slowly in vanilla sugar until it cracks when you bite.,Sweet,
+RAW,Whole raw,cooking,250g=1850 | 500g=3600 | 1kg=6990,yes,no,images/demo/raw.webp | images/demo/raw-bowl.webp,"Large whole white cashews for curries, sweets and cashew milk.",Unroasted,
+MILK,Milk chocolate,sweet,100g=1100 | 250g=2650 | 500g=5150,yes,no,images/demo/milk.webp,Smooth milk chocolate over a whole roasted cashew.,Sweet,Contains milk
+PIECES,Cashew pieces,cooking,250g=1450 | 500g=2790 | 1kg=5450,yes,no,images/demo/pieces.webp,"Broken pieces for cakes, rice and gravy. Same nut, lower price.",Unroasted,
+BOX,Gift box,gifts,4 flavours=4400 | 6 flavours=6400,yes,yes,,"Choose the flavours yourself. 100g of each, packed together in one box.",,
